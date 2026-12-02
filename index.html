@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!--
+  ============================================================
+  SITE: Mariana Nunes | Psicóloga Infantojuvenil (Goiânia)
+  ------------------------------------------------------------
+  ANTES DE PUBLICAR, TROCAR / CONFIRMAR:
+  1. CRP 09/XXXXX  -> número real do CRP (aparece 4 vezes; buscar "XXXXX").
+     O Código de Ética do CFP (art. 20) exige nome + "Psicóloga" + CRP
+     em toda divulgação.
+  2. Fotos -> procurar "TROCAR FOTO" e substituir os blocos por <img>.
+  3. WhatsApp -> confirmar se o (62) 99242-1552 é WhatsApp.
+  4. Atendimentos -> confirmar com a Mariana se faz avaliação
+     neuropsicológica, faixa etária, atendimento online e convênios.
+  5. Domínio -> trocar "https://www.seudominio.com.br/" nas tags og:url
+     e no JSON-LD.
+  6. Avaliações (seção #avaliacoes) -> trechos reais do Google Maps, sem
+     nomes, para preservar o sigilo. Confirmar com a Mariana se ela quer
+     manter a seção, já que publicar depoimentos é responsabilidade dela
+     perante o CRP. A nota (5,0) é fixa: atualizar à mão se mudar no
+     Google.
+  ============================================================
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mariana Nunes | Psicóloga Infantojuvenil em Goiânia</title>
+<meta name="description" content="Psicoterapia para crianças e adolescentes com Terapia Cognitivo-Comportamental, neuropsicologia e intervenção ABA para TEA e DI, além de orientação de pais. Consultório no Setor Central de Goiânia.">
+<meta name="theme-color" content="#22305B">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Mariana Nunes | Psicóloga Infantojuvenil em Goiânia">
+<meta property="og:description" content="Psicoterapia para crianças e adolescentes, intervenção ABA para TEA e DI e orientação de pais no Setor Central de Goiânia.">
+<meta property="og:url" content="https://www.seudominio.com.br/">
+<!-- <meta property="og:image" content="https://www.seudominio.com.br/img/compartilhar.jpg"> -->
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 28'%3E%3Cg fill='none' stroke-width='5'%3E%3Cpath d='M2.5 28a19.5 19.5 0 0 1 39 0' stroke='%23EE8FA4'/%3E%3Cpath d='M9 28a13 13 0 0 1 26 0' stroke='%23F4B63F'/%3E%3Cpath d='M15.5 28a6.5 6.5 0 0 1 13 0' stroke='%2379B8E3'/%3E%3C/g%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500..800&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalBusiness",
+  "name": "Psicóloga Mariana Nunes",
+  "description": "Psicóloga infantojuvenil em Goiânia. Psicoterapia com TCC, neuropsicologia, intervenção ABA para TEA e DI e orientação de pais.",
+  "url": "https://www.seudominio.com.br/",
+  "telephone": "+55-62-99242-1552",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Alameda dos Buritis, 408, Sala 405, Edifício Buriti Center",
+    "addressLocality": "Goiânia",
+    "addressRegion": "GO",
+    "postalCode": "74015-080",
+    "addressCountry": "BR"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": -16.6788061, "longitude": -49.2619785 },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "opens": "08:00",
+    "closes": "19:00"
+  }],
+  "sameAs": ["https://www.instagram.com/psicologa.mariananunes/"]
+}
+</script>
+
+<style>
+  :root {
+    --ink: #22305B;
+    --ink-2: #4A5579;
+    --paper: #FFFFFF;
+    --wash: #EEF4FA;
+    --wash-sun: #FFF5DE;
+    --wash-rose: #FDEBF0;
+    --sun: #F4B63F;
+    --rose: #EE8FA4;
+    --leaf: #5EA37B;
+    --leaf-dk: #2E7650;
+    --sky: #79B8E3;
+    --line: rgba(34, 48, 91, .14);
+    --on-ink: #C9D2E6;
+    --display: "Bricolage Grotesque", "Trebuchet MS", system-ui, sans-serif;
+    --body: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 92px; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    font-family: var(--body);
+    font-size: 1.125rem;
+    line-height: 1.6;
+    color: var(--ink);
+    background: var(--paper);
+    -webkit-font-smoothing: antialiased;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; }
+  p { margin: 0; }
+  :focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; border-radius: 6px; }
+
+  .wrap { width: min(1160px, 100% - 2.5rem); margin-inline: auto; }
+
+  h1, h2, h3 { font-family: var(--display); margin: 0; color: var(--ink); }
+  h1 {
+    font-size: clamp(2.5rem, 5.4vw, 4.35rem);
+    font-weight: 760;
+    line-height: 1.02;
+    letter-spacing: -0.035em;
+    max-width: 14ch;
+  }
+  h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 720;
+    line-height: 1.06;
+    letter-spacing: -0.028em;
+    max-width: 18ch;
+  }
+  h3 { font-size: 1.375rem; font-weight: 680; line-height: 1.2; letter-spacing: -0.012em; }
+  .lede { font-size: 1.25rem; line-height: 1.55; color: var(--ink-2); max-width: 54ch; }
+
+  .skip {
+    position: absolute; left: 1rem; top: -4rem; z-index: 100;
+    background: var(--ink); color: #fff; padding: .7rem 1rem; border-radius: 8px;
+  }
+  .skip:focus { top: 1rem; }
+
+  /* ---------- Botões ---------- */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: .6rem;
+    font: 700 1.05rem/1 var(--body);
+    padding: 1.05rem 1.5rem;
+    border-radius: 999px;
+    border: 2px solid transparent;
+    text-decoration: none;
+    transition: background-color .2s, color .2s, border-color .2s;
+  }
+  .btn svg { width: 1.2em; height: 1.2em; flex: none; }
+  .btn-wa { background: var(--leaf-dk); color: #fff; }
+  .btn-wa:hover { background: #245F40; }
+  .btn-line { border-color: var(--ink); color: var(--ink); }
+  .btn-line:hover { background: var(--ink); color: #fff; }
+  .btn-sm { padding: .75rem 1.15rem; font-size: .98rem; }
+
+  /* ---------- Cabeçalho ---------- */
+  .site-header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(255, 255, 255, .95);
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .header-inner { display: flex; align-items: center; gap: 1.75rem; min-height: 78px; }
+  .brand { display: flex; align-items: center; gap: .8rem; text-decoration: none; margin-right: auto; }
+  .brand-mark { width: 44px; height: 28px; flex: none; }
+  .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+  .brand-text strong { font-family: var(--display); font-size: 1.25rem; font-weight: 720; letter-spacing: -0.02em; }
+  .brand-text span { font-size: .86rem; color: var(--ink-2); }
+  .nav ul { display: flex; gap: 1.6rem; list-style: none; margin: 0; padding: 0; }
+  .nav a { text-decoration: none; font-size: 1rem; padding: .35rem 0; border-bottom: 2px solid transparent; }
+  .nav a:hover { border-bottom-color: var(--sun); }
+  .menu-toggle {
+    display: none; align-items: center; gap: .5rem;
+    font: 700 1rem/1 var(--body); color: var(--ink);
+    background: none; border: 2px solid var(--ink); border-radius: 999px; padding: .6rem 1rem; cursor: pointer;
+  }
+  .menu-toggle span { display: block; width: 16px; height: 2px; background: currentColor; box-shadow: 0 -5px 0 currentColor, 0 5px 0 currentColor; }
+
+  /* ---------- Hero ---------- */
+  .hero { background: var(--wash); overflow: hidden; padding-top: clamp(2.5rem, 6vw, 5rem); }
+  .hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(2rem, 5vw, 4rem); align-items: end; }
+  .hero-copy { padding-bottom: clamp(3rem, 7vw, 6rem); }
+  .hero .lede { margin-top: 1.5rem; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2.2rem; }
+  .hero-facts { list-style: none; padding: 0; margin: 2.4rem 0 0; display: flex; flex-wrap: wrap; gap: .7rem 1.7rem; font-size: 1rem; color: var(--ink-2); }
+  .hero-facts li { display: flex; align-items: center; gap: .55rem; }
+  .hero-facts li::before { content: ""; width: .7rem; height: .7rem; border-radius: 50%; background: var(--dot, var(--sun)); flex: none; }
+  .hero-facts li:nth-child(2) { --dot: var(--rose); }
+  .hero-facts li:nth-child(3) { --dot: var(--leaf); }
+
+  /* O empilhador de arco-íris: cada arco é concêntrico ao de fora */
+  .hero-art { display: flex; justify-content: center; align-items: flex-end; }
+  .stacker {
+    --t: clamp(14px, 2.1vw, 24px);
+    --pw: clamp(196px, 22vw, 290px);
+    --ph: calc(var(--pw) * 1.22);
+    position: relative;
+    width: calc(var(--pw) + 8 * var(--t));
+    height: calc(var(--ph) + 4 * var(--t));
+  }
+  .arch {
+    position: absolute;
+    border-radius: 999px 999px 0 0;
+    animation: stack .75s cubic-bezier(.34, 1.4, .64, 1) both;
+  }
+  .arch-1 { inset: 0; background: var(--rose); }
+  .arch-2 { inset: var(--t) var(--t) 0; background: var(--sun); animation-delay: .12s; }
+  .arch-3 { inset: calc(2 * var(--t)) calc(2 * var(--t)) 0; background: var(--leaf); animation-delay: .24s; }
+  .arch-4 { inset: calc(3 * var(--t)) calc(3 * var(--t)) 0; background: var(--sky); animation-delay: .36s; }
+  .arch-photo {
+    inset: calc(4 * var(--t)) calc(4 * var(--t)) 0;
+    background: #fff; overflow: hidden; animation-delay: .48s;
+  }
+  .arch-photo img { width: 100%; height: 100%; object-fit: cover; }
+  .toy { position: absolute; bottom: 0; animation: pop .55s .85s cubic-bezier(.34, 1.56, .64, 1) both; }
+  .toy-ball { left: calc(-2.3 * var(--t)); width: calc(3.6 * var(--t)); aspect-ratio: 1; border-radius: 50%; background: var(--ink); }
+  .toy-tri {
+    right: calc(-2.6 * var(--t)); width: calc(4.2 * var(--t)); height: calc(3.7 * var(--t));
+    background: var(--sun); clip-path: polygon(50% 0, 100% 100%, 0 100%);
+    animation-delay: .95s;
+  }
+  @keyframes stack { from { transform: translateY(32px); opacity: 0; } to { transform: none; opacity: 1; } }
+  @keyframes pop { from { transform: scale(.3); opacity: 0; } to { transform: none; opacity: 1; } }
+
+  .photo-placeholder {
+    height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end;
+    gap: .6rem; padding-bottom: 18%; color: var(--ink-2); font-size: .9rem; text-align: center;
+  }
+  .photo-placeholder svg { width: 38%; color: var(--sky); }
+
+  /* ---------- Seções ---------- */
+  .section { padding: clamp(4.5rem, 9vw, 7.5rem) 0; }
+  .tint-sky { background: var(--wash); }
+  .tint-sun { background: var(--wash-sun); }
+  .section-head { display: grid; gap: 1.2rem; margin-bottom: clamp(2.5rem, 5vw, 3.75rem); }
+
+  /* Sobre */
+  .about-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(2.5rem, 6vw, 5.5rem); align-items: start; }
+  .about-text h2 { max-width: 16ch; }
+  .about-text .body { margin-top: 2rem; display: grid; gap: 1.15rem; max-width: 60ch; }
+  .creds { border: 2px solid var(--ink); border-radius: 28px; padding: clamp(1.6rem, 3vw, 2.2rem); }
+  .creds h3 { margin-bottom: 1.4rem; }
+  .creds ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.1rem; }
+  .creds li { display: grid; grid-template-columns: 26px 1fr; gap: .9rem; align-items: start; line-height: 1.4; }
+  .creds svg { width: 26px; height: 26px; margin-top: .05rem; }
+  .creds-note { margin-top: 1.6rem; padding-top: 1.2rem; border-top: 1px solid var(--line); font-size: 1rem; color: var(--ink-2); }
+
+  /* Formas usadas como ícones (a mesma forma = o mesmo tema no site todo) */
+  .f-sun { fill: var(--sun); }
+  .f-rose { fill: var(--rose); }
+  .f-leaf { fill: var(--leaf); stroke: var(--leaf); stroke-width: 4; stroke-linejoin: round; }
+  .f-sky { fill: var(--sky); }
+
+  /* Atendimentos */
+  .services { display: grid; grid-template-columns: repeat(2, 1fr); column-gap: clamp(2rem, 5vw, 4.5rem); }
+  .service { display: grid; grid-template-columns: 60px 1fr; gap: 1.4rem; padding: 2.2rem 0; border-top: 2px solid var(--line); }
+  .service svg { width: 60px; height: 60px; }
+  .service h3 { margin-bottom: .65rem; }
+  .service p { color: var(--ink-2); }
+
+  /* Quando procurar */
+  .signs-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(2.5rem, 6vw, 5rem); align-items: start; }
+  .signs-intro { display: grid; gap: 1.3rem; position: sticky; top: 120px; }
+  .signs { list-style: none; margin: 0; padding: 0; }
+  .signs li { position: relative; padding: 1.05rem 0 1.05rem 2.2rem; border-bottom: 1px solid var(--line); }
+  .signs li:first-child { border-top: 1px solid var(--line); }
+  .signs li::before { content: ""; position: absolute; left: 0; top: 1.45rem; width: .85rem; height: .85rem; border-radius: 50%; background: var(--dot, var(--sun)); }
+  .signs li:nth-child(4n+2) { --dot: var(--rose); }
+  .signs li:nth-child(4n+3) { --dot: var(--leaf); }
+  .signs li:nth-child(4n+4) { --dot: var(--sky); }
+
+  /* Como funciona */
+  .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(1.5rem, 3vw, 2.5rem); counter-reset: step; }
+  .step { counter-increment: step; }
+  .step::before {
+    content: counter(step);
+    display: grid; place-items: center;
+    width: 3.3rem; height: 3.3rem; border-radius: 50%;
+    background: var(--dot, var(--sun));
+    font: 720 1.55rem/1 var(--display); color: var(--ink);
+    margin-bottom: 1.3rem;
+  }
+  .step:nth-child(2) { --dot: var(--rose); }
+  .step:nth-child(3) { --dot: var(--leaf); }
+  .step:nth-child(4) { --dot: var(--sky); }
+  .step h3 { margin-bottom: .55rem; }
+  .step p { color: var(--ink-2); }
+
+  /* Consultório */
+  .space-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2.5rem, 6vw, 5rem); align-items: center; }
+  .space-text { display: grid; gap: 1.3rem; }
+  .features { list-style: none; margin: .8rem 0 0; padding: 0; display: grid; gap: .85rem; }
+  .features li { display: grid; grid-template-columns: 28px 1fr; gap: .8rem; align-items: start; }
+  .features svg { width: 28px; height: 28px; color: var(--leaf-dk); }
+  .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .frame { overflow: hidden; display: grid; place-items: center; text-align: center; color: var(--ink-2); font-size: .92rem; padding: 1rem; }
+  .frame img { width: 100%; height: 100%; object-fit: cover; }
+  .frame-arch { grid-row: span 2; border-radius: 999px 999px 18px 18px; background: var(--wash); }
+  .frame-circle { border-radius: 50%; aspect-ratio: 1; background: var(--wash-sun); }
+  .frame-square { border-radius: 26px; aspect-ratio: 1; background: var(--wash-rose); }
+
+  /* Avaliações */
+  .tint-rose { background: var(--wash-rose); }
+  .reviews-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1.5rem 3rem; margin-bottom: clamp(2.5rem, 5vw, 3.5rem); }
+  .rating { display: grid; grid-template-columns: auto auto; column-gap: 1rem; row-gap: .3rem; align-items: center; }
+  .rating-num { grid-row: span 2; font: 760 2.9rem/1 var(--display); letter-spacing: -0.03em; }
+  .stars { color: #E9A21F; font-size: 1.35rem; letter-spacing: .12em; line-height: 1; }
+  .rating-meta { font-size: 1rem; color: var(--ink-2); line-height: 1.2; }
+  .reviews { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+  .review { margin: 0; background: #fff; border-radius: 28px; padding: clamp(1.6rem, 3vw, 2.2rem); display: flex; flex-direction: column; gap: 1.4rem; }
+  .review svg { width: 34px; height: 34px; }
+  .review blockquote { margin: 0; flex: 1; }
+  .review blockquote p { font: 620 1.35rem/1.35 var(--display); letter-spacing: -0.01em; }
+  .review figcaption { font-size: .95rem; color: var(--ink-2); }
+  .reviews-more { margin-top: 2rem; }
+
+  /* Dúvidas */
+  .faq-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(2.5rem, 6vw, 5rem); align-items: start; }
+  .faq-grid .section-head { position: sticky; top: 120px; }
+  details { border-bottom: 2px solid var(--line); }
+  details:first-of-type { border-top: 2px solid var(--line); }
+  summary {
+    list-style: none; cursor: pointer; position: relative;
+    padding: 1.4rem 3rem 1.4rem 0;
+    font: 680 1.25rem/1.3 var(--display); letter-spacing: -0.01em;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after {
+    content: ""; position: absolute; right: .5rem; top: 50%;
+    width: 12px; height: 12px;
+    border-right: 3px solid var(--ink); border-bottom: 3px solid var(--ink);
+    transform: translateY(-70%) rotate(45deg); transition: transform .2s;
+  }
+  details[open] summary::after { transform: translateY(-25%) rotate(-135deg); }
+  details p { padding: 0 2rem 1.6rem 0; color: var(--ink-2); max-width: 62ch; }
+
+  /* Endereço */
+  .local-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(2.5rem, 5vw, 4rem); align-items: stretch; }
+  .local-info { display: grid; gap: 2rem; align-content: start; }
+  address { font-style: normal; font-size: 1.2rem; line-height: 1.55; }
+  address strong { font-family: var(--display); font-weight: 680; }
+  .hours { display: grid; grid-template-columns: auto 1fr; gap: .55rem 2rem; margin: 0; }
+  .hours dt { font-weight: 700; }
+  .hours dd { margin: 0; color: var(--ink-2); }
+  .local-actions { display: flex; flex-wrap: wrap; gap: .8rem; }
+  .map { border: 2px solid var(--ink); border-radius: 28px; overflow: hidden; min-height: 420px; background: var(--wash); }
+  .map iframe { display: block; width: 100%; height: 100%; min-height: 420px; border: 0; }
+
+  /* Fechamento + rodapé */
+  .closing { background: var(--ink); color: var(--on-ink); padding-top: clamp(4.5rem, 9vw, 7rem); }
+  .closing h2 { color: #fff; max-width: 15ch; }
+  .closing .lede { color: var(--on-ink); margin-top: 1.3rem; }
+  .closing-actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2.2rem; }
+  .closing .btn-wa { background: var(--sun); color: var(--ink); }
+  .closing .btn-wa:hover { background: #F7C766; }
+  .closing .btn-line { border-color: rgba(255, 255, 255, .7); color: #fff; }
+  .closing .btn-line:hover { background: #fff; color: var(--ink); }
+  .footer {
+    margin-top: clamp(4rem, 8vw, 6rem);
+    padding: 2.5rem 0 7rem;
+    border-top: 1px solid rgba(255, 255, 255, .16);
+    display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 2rem;
+    font-size: 1rem; line-height: 1.6;
+  }
+  .footer strong { color: #fff; font-family: var(--display); font-weight: 680; font-size: 1.15rem; }
+  .footer a { color: #fff; }
+  .footer-note { grid-column: 1 / -1; font-size: .95rem; padding-top: 1.5rem; border-top: 1px solid rgba(255, 255, 255, .16); }
+
+  /* Botão flutuante */
+  .wa-float {
+    position: fixed; right: 1rem; bottom: 1rem; z-index: 60;
+    display: inline-flex; align-items: center; gap: .5rem;
+    background: var(--leaf-dk); color: #fff; text-decoration: none; font-weight: 700;
+    padding: .9rem 1.25rem; border-radius: 999px;
+    box-shadow: 0 10px 28px rgba(34, 48, 91, .28);
+    transition: opacity .25s, transform .25s;
+  }
+  .wa-float svg { width: 1.25rem; height: 1.25rem; }
+  .wa-float.is-hidden { opacity: 0; transform: translateY(12px); pointer-events: none; }
+
+  /* ---------- Responsivo ---------- */
+  @media (max-width: 960px) {
+    .nav {
+      position: absolute; top: 100%; left: 0; right: 0;
+      background: #fff; border-bottom: 1px solid var(--line);
+      display: none;
+    }
+    .nav.is-open { display: block; }
+    .nav ul { flex-direction: column; gap: 0; padding: .25rem 1.25rem 1rem; }
+    .nav a { display: block; padding: .95rem 0; border-bottom: 1px solid var(--line); }
+    .menu-toggle { display: inline-flex; }
+    .header-cta { display: none; }
+
+    .hero-grid, .about-grid, .signs-grid, .space-grid, .faq-grid, .local-grid { grid-template-columns: 1fr; }
+    .hero-copy { padding-bottom: 1rem; }
+    .hero-art { padding-top: 1.5rem; }
+    .signs-intro, .faq-grid .section-head { position: static; }
+    .steps { grid-template-columns: repeat(2, 1fr); }
+    .reviews { grid-template-columns: 1fr; }
+    .footer { grid-template-columns: 1fr 1fr; }
+    .footer > div:first-child { grid-column: 1 / -1; }
+  }
+  @media (max-width: 640px) {
+    body { font-size: 1.0625rem; }
+    .brand-text span { font-size: .8rem; }
+    .services { grid-template-columns: 1fr; }
+    .service { grid-template-columns: 48px 1fr; gap: 1.1rem; }
+    .service svg { width: 48px; height: 48px; }
+    .steps { grid-template-columns: 1fr; }
+    .hero-actions .btn, .closing-actions .btn, .local-actions .btn { width: 100%; }
+    .footer { grid-template-columns: 1fr; }
+    .map, .map iframe { min-height: 320px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .arch, .toy { animation: none; }
+    *, *::before, *::after { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#inicio" aria-label="Mariana Nunes, psicóloga infantojuvenil, voltar ao início">
+      <svg class="brand-mark" viewBox="0 0 44 28" aria-hidden="true">
+        <g fill="none" stroke-width="5">
+          <path d="M2.5 28a19.5 19.5 0 0 1 39 0" stroke="#EE8FA4"/>
+          <path d="M9 28a13 13 0 0 1 26 0" stroke="#F4B63F"/>
+          <path d="M15.5 28a6.5 6.5 0 0 1 13 0" stroke="#79B8E3"/>
+        </g>
+      </svg>
+      <span class="brand-text">
+        <strong>Mariana Nunes</strong>
+        <span>Psicóloga infantojuvenil, CRP 09/XXXXX</span>
+      </span>
+    </a>
+
+    <nav class="nav" id="menu" aria-label="Principal">
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#atendimentos">Atendimentos</a></li>
+        <li><a href="#como-funciona">Como funciona</a></li>
+        <li><a href="#duvidas">Dúvidas</a></li>
+        <li><a href="#endereco">Endereço</a></li>
+      </ul>
+    </nav>
+
+    <a class="btn btn-wa btn-sm header-cta" href="https://wa.me/5562992421552?text=Ol%C3%A1%2C%20Mariana!%20Vim%20pelo%20site%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">
+      <span aria-hidden="true"></span> Menu
+    </button>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <!-- ============ INÍCIO ============ -->
+  <section class="hero" id="inicio">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>Um espaço para a criança ser ouvida e para a família entender junto.</h1>
+        <p class="lede">Psicoterapia para crianças e adolescentes com Terapia Cognitivo-Comportamental, neuropsicologia e intervenção ABA para TEA e DI. Consultório no Setor Central de Goiânia.</p>
+        <div class="hero-actions">
+          <a class="btn btn-wa" href="https://wa.me/5562992421552?text=Ol%C3%A1%2C%20Mariana!%20Vim%20pelo%20site%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            Conversar pelo WhatsApp
+          </a>
+          <a class="btn btn-line" href="#endereco">Ver endereço e horários</a>
+        </div>
+        <ul class="hero-facts">
+          <li>Segunda a sexta, das 8h às 19h</li>
+          <li>Entrada acessível para cadeira de rodas</li>
+          <li>Atendimento com hora marcada</li>
+        </ul>
+      </div>
+
+      <div class="hero-art">
+        <div class="stacker">
+          <span class="arch arch-1" aria-hidden="true"></span>
+          <span class="arch arch-2" aria-hidden="true"></span>
+          <span class="arch arch-3" aria-hidden="true"></span>
+          <span class="arch arch-4" aria-hidden="true"></span>
+          <div class="arch arch-photo">
+            <!-- TROCAR FOTO: substitua o bloco abaixo por
+                 <img src="img/mariana.jpg" alt="Psicóloga Mariana Nunes sorrindo no consultório"> -->
+            <div class="photo-placeholder" role="img" aria-label="Espaço para a foto da Mariana">
+              <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="22" r="12" fill="none" stroke="currentColor" stroke-width="4"/><path d="M10 58c2-12 11-19 22-19s20 7 22 19" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>
+              Foto da Mariana
+            </div>
+          </div>
+          <span class="toy toy-ball" aria-hidden="true"></span>
+          <span class="toy toy-tri" aria-hidden="true"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SOBRE ============ -->
+  <section class="section" id="sobre">
+    <div class="wrap about-grid">
+      <div class="about-text">
+        <h2>Oi, eu sou a Mariana. No consultório, as crianças me chamam de tia Mari.</h2>
+        <div class="body">
+          <p>Sou psicóloga infantojuvenil e atendo crianças, adolescentes e suas famílias no Setor Central de Goiânia.</p>
+          <p>Meu trabalho parte de uma ideia simples: cada criança tem o seu jeito e o seu tempo, e merece ser acolhida assim. Por isso as sessões são planejadas para cada uma, com brincadeiras, histórias e materiais escolhidos com cuidado.</p>
+          <p>A família também faz parte do processo. Mães, pais e cuidadores recebem orientação ao longo do caminho, para que o que acontece no consultório continue em casa e na escola.</p>
+        </div>
+      </div>
+
+      <aside class="creds" aria-labelledby="creds-title">
+        <h3 id="creds-title">Formação e registro</h3>
+        <ul>
+          <li>
+            <svg viewBox="0 0 56 56" aria-hidden="true"><rect class="f-rose" x="6" y="6" width="44" height="44" rx="11"/></svg>
+            <span>Psicóloga, CRP 09/XXXXX</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f-sun" cx="28" cy="28" r="24"/></svg>
+            <span>Especialista em Terapia Cognitivo-Comportamental</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 56 56" aria-hidden="true"><path class="f-leaf" d="M28 7 50 48H6Z"/></svg>
+            <span>Especialista em Neuropsicologia</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 56 56" aria-hidden="true"><path class="f-sky" d="M6 52V30a22 22 0 0 1 44 0v22Z"/></svg>
+            <span>Especialista em ABA para TEA e DI</span>
+          </li>
+        </ul>
+        <p class="creds-note">Acompanhe o dia a dia do consultório no Instagram <a href="https://www.instagram.com/psicologa.mariananunes/" target="_blank" rel="noopener">@psicologa.mariananunes</a>.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ ATENDIMENTOS ============ -->
+  <section class="section tint-sun" id="atendimentos">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Como posso ajudar</h2>
+        <p class="lede">Atendimento para crianças e adolescentes, sempre com a família por perto.</p>
+      </div>
+
+      <div class="services">
+        <article class="service">
+          <svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f-sun" cx="28" cy="28" r="24"/></svg>
+          <div>
+            <h3>Psicoterapia infantojuvenil</h3>
+            <p>Sessões baseadas na Terapia Cognitivo-Comportamental e adaptadas à idade. Com brincadeiras, desenhos e histórias, trabalhamos para que a criança consiga nomear o que sente e encontrar jeitos mais tranquilos de lidar com medos, frustrações e conflitos. Com adolescentes, a conversa ganha mais espaço.</p>
+          </div>
+        </article>
+
+        <article class="service">
+          <svg viewBox="0 0 56 56" aria-hidden="true"><path class="f-sky" d="M6 52V30a22 22 0 0 1 44 0v22Z"/></svg>
+          <div>
+            <h3>Intervenção ABA para TEA e DI</h3>
+            <p>Intervenção baseada na Análise do Comportamento Aplicada para crianças com Transtorno do Espectro Autista e Deficiência Intelectual. Os objetivos, como comunicação, autonomia e convivência, são definidos a partir das necessidades de cada criança e acompanhados junto com a família.</p>
+          </div>
+        </article>
+
+        <article class="service">
+          <svg viewBox="0 0 56 56" aria-hidden="true"><path class="f-leaf" d="M28 7 50 48H6Z"/></svg>
+          <div>
+            <h3>Neuropsicologia</h3>
+            <p>Um olhar atento para atenção, memória, linguagem e organização, e para como isso aparece no comportamento e na aprendizagem. Essa compreensão orienta o plano de cuidado e a conversa com a escola e com outros profissionais.</p>
+          </div>
+        </article>
+
+        <article class="service">
+          <svg viewBox="0 0 56 56" aria-hidden="true"><rect class="f-rose" x="6" y="6" width="44" height="44" rx="11"/></svg>
+          <div>
+            <h3>Orientação de pais</h3>
+            <p>Encontros com mães, pais e cuidadores para entender o que está acontecendo e combinar estratégias para casa: rotina, limites, comunicação e o manejo das birras do dia a dia.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ QUANDO PROCURAR ============ -->
+  <section class="section" id="quando-procurar">
+    <div class="wrap signs-grid">
+      <div class="signs-intro">
+        <h2>Quando vale a pena procurar ajuda</h2>
+        <p class="lede">Não é preciso ter certeza de que é “caso de terapia” para conversar. A primeira conversa serve justamente para entender o que a criança precisa.</p>
+      </div>
+      <ul class="signs">
+        <li>Medos, preocupações ou ansiedade que atrapalham a rotina</li>
+        <li>Birras e explosões frequentes, difíceis de acalmar</li>
+        <li>Dificuldade para fazer amigos, se comunicar ou dizer o que sente</li>
+        <li>Mudanças na família, como separação, mudança de casa, chegada de um irmão ou perda de alguém querido</li>
+        <li>Queixas da escola sobre atenção, comportamento ou aprendizagem</li>
+        <li>Diagnóstico ou suspeita de TEA, ou atraso no desenvolvimento</li>
+        <li>Tristeza, isolamento ou mudanças bruscas de humor na adolescência</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ COMO FUNCIONA ============ -->
+  <section class="section tint-sky" id="como-funciona">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Do primeiro contato às sessões</h2>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <h3>Você manda uma mensagem</h3>
+          <p>Pelo WhatsApp, você conta um pouco sobre a criança e combinamos um horário.</p>
+        </li>
+        <li class="step">
+          <h3>Primeira conversa com os responsáveis</h3>
+          <p>Um encontro para conhecer a história, a rotina e o que preocupa a família.</p>
+        </li>
+        <li class="step">
+          <h3>Sessões com a criança</h3>
+          <p>No consultório, com recursos lúdicos escolhidos para a idade e para os objetivos combinados.</p>
+        </li>
+        <li class="step">
+          <h3>Acompanhamento com a família</h3>
+          <p>Encontros de orientação e, quando faz sentido, conversa com a escola e com outros profissionais.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ CONSULTÓRIO ============ -->
+  <section class="section" id="consultorio">
+    <div class="wrap space-grid">
+      <div class="space-text">
+        <h2>Um consultório pensado para crianças</h2>
+        <p class="lede">Tinta, massinha, blocos de montar e fantasias fazem parte das sessões. É brincando que a criança mostra o que sente e experimenta novas formas de agir.</p>
+        <ul class="features">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Entrada e estacionamento acessíveis para cadeira de rodas</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Banheiro no local</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Atendimento com hora marcada</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Edifício Buriti Center, no Setor Central</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="gallery">
+        <!-- TROCAR FOTO: troque o texto de cada .frame por <img src="img/consultorio-1.jpg" alt="Descrição da foto"> -->
+        <div class="frame frame-arch" role="img" aria-label="Espaço para foto do consultório">Foto do consultório</div>
+        <div class="frame frame-circle" role="img" aria-label="Espaço para foto dos recursos lúdicos">Foto dos brinquedos</div>
+        <div class="frame frame-square" role="img" aria-label="Espaço para foto da sala de atendimento">Foto da sala</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AVALIAÇÕES ============ -->
+  <!-- Trechos reais das avaliações do Google Maps, sem nomes para preservar o sigilo.
+       Ficaram de fora menções aos filhos e frases como "a melhor de todas",
+       que as orientações dos Conselhos de Psicologia pedem para evitar. -->
+  <section class="section tint-rose" id="avaliacoes">
+    <div class="wrap">
+      <div class="reviews-head">
+        <h2>O que as famílias dizem no Google</h2>
+        <div class="rating" role="img" aria-label="Nota 5,0 de 5 no Google">
+          <span class="rating-num" aria-hidden="true">5,0</span>
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <span class="rating-meta" aria-hidden="true">Nota no Google</span>
+        </div>
+      </div>
+
+      <div class="reviews">
+        <figure class="review">
+          <svg viewBox="0 0 56 56" aria-hidden="true"><circle class="f-sun" cx="28" cy="28" r="24"/></svg>
+          <blockquote><p>“Ela tem um carinho imenso pelo que faz, acolhendo com tanta delicadeza e atenção…”</p></blockquote>
+          <figcaption>Avaliação 5 estrelas no Google</figcaption>
+        </figure>
+        <figure class="review">
+          <svg viewBox="0 0 56 56" aria-hidden="true"><path class="f-sky" d="M6 52V30a22 22 0 0 1 44 0v22Z"/></svg>
+          <blockquote><p>“Profissional incrível, indico de olhos fechados! O lugar é lindo e aconchegante.”</p></blockquote>
+          <figcaption>Avaliação 5 estrelas no Google</figcaption>
+        </figure>
+        <figure class="review">
+          <svg viewBox="0 0 56 56" aria-hidden="true"><path class="f-leaf" d="M28 7 50 48H6Z"/></svg>
+          <blockquote><p>“Cuidou de nós com tanto cuidado e profissionalismo.”</p></blockquote>
+          <figcaption>Avaliação 5 estrelas no Google</figcaption>
+        </figure>
+      </div>
+
+      <div class="reviews-more">
+        <a class="btn btn-line" href="https://maps.app.goo.gl/t8oiyZxsenknTWUD8" target="_blank" rel="noopener">Ver as avaliações no Google</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DÚVIDAS ============ -->
+  <section class="section tint-sun" id="duvidas">
+    <div class="wrap faq-grid">
+      <div class="section-head">
+        <h2>Perguntas frequentes</h2>
+        <p class="lede">Não encontrou o que procurava? Mande uma mensagem pelo WhatsApp.</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Quem pode ser atendido?</summary>
+          <p>Crianças e adolescentes. Na primeira conversa com os responsáveis, avaliamos juntos se a psicoterapia é indicada neste momento e qual o melhor caminho.</p>
+        </details>
+        <details>
+          <summary>Os pais participam do processo?</summary>
+          <p>Sim. Além das sessões com a criança, há momentos de orientação com os responsáveis. É assim que o trabalho do consultório chega à rotina de casa.</p>
+        </details>
+        <details>
+          <summary>Preciso de encaminhamento do médico ou da escola?</summary>
+          <p>Não é necessário. Se a criança já tiver laudos, relatórios escolares ou avaliações anteriores, vale levar na primeira conversa.</p>
+        </details>
+        <details>
+          <summary>Como faço para saber valores e horários?</summary>
+          <p>Valores, formas de pagamento e horários disponíveis são informados pelo WhatsApp (62) 99242-1552. O atendimento é sempre com hora marcada.</p>
+        </details>
+        <details>
+          <summary>O consultório é acessível?</summary>
+          <p>Sim. A entrada e o estacionamento são acessíveis para cadeira de rodas, e há banheiro no local.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ENDEREÇO ============ -->
+  <section class="section" id="endereco">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Onde fica o consultório</h2>
+      </div>
+      <div class="local-grid">
+        <div class="local-info">
+          <address>
+            <strong>Edifício Buriti Center, sala 405</strong><br>
+            Alameda dos Buritis, 408<br>
+            Setor Central, Goiânia, GO<br>
+            CEP 74015-080
+          </address>
+          <dl class="hours">
+            <dt>Segunda a sexta</dt><dd>8h às 19h</dd>
+            <dt>Sábado e domingo</dt><dd>Fechado</dd>
+          </dl>
+          <div class="local-actions">
+            <a class="btn btn-line" href="https://maps.app.goo.gl/t8oiyZxsenknTWUD8" target="_blank" rel="noopener">Abrir no Google Maps</a>
+            <a class="btn btn-line" href="tel:+5562992421552">Ligar (62) 99242-1552</a>
+          </div>
+        </div>
+        <div class="map">
+          <iframe
+            title="Mapa com a localização do consultório da psicóloga Mariana Nunes"
+            src="https://maps.google.com/maps?q=Psic%C3%B3loga%20Mariana%20Nunes%2C%20Alameda%20dos%20Buritis%2C%20408%2C%20Setor%20Central%2C%20Goi%C3%A2nia&z=17&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FECHAMENTO + RODAPÉ ============ -->
+<footer class="closing">
+  <div class="wrap">
+    <h2>Ficou com alguma dúvida? Mande uma mensagem.</h2>
+    <p class="lede">Conte um pouco sobre a criança ou o adolescente e combinamos o melhor horário para a primeira conversa.</p>
+    <div class="closing-actions">
+      <a class="btn btn-wa" href="https://wa.me/5562992421552?text=Ol%C3%A1%2C%20Mariana!%20Vim%20pelo%20site%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        Conversar pelo WhatsApp
+      </a>
+      <a class="btn btn-line" href="https://www.instagram.com/psicologa.mariananunes/" target="_blank" rel="noopener">Seguir no Instagram</a>
+    </div>
+
+    <div class="footer">
+      <div>
+        <strong>Mariana Nunes</strong><br>
+        Psicóloga, CRP 09/XXXXX<br>
+        Psicologia infantojuvenil em Goiânia
+      </div>
+      <div>
+        Alameda dos Buritis, 408, sala 405<br>
+        Setor Central, Goiânia, GO<br>
+        Segunda a sexta, das 8h às 19h
+      </div>
+      <div>
+        <a href="tel:+5562992421552">(62) 99242-1552</a><br>
+        <a href="https://www.instagram.com/psicologa.mariananunes/" target="_blank" rel="noopener">@psicologa.mariananunes</a>
+      </div>
+      <p class="footer-note">Este site não realiza atendimento de urgência. Em situação de crise, ligue 188 (CVV, 24 horas) ou 192 (SAMU). © <span id="ano">2026</span> Mariana Nunes, Psicóloga, CRP 09/XXXXX.</p>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float is-hidden" href="https://wa.me/5562992421552?text=Ol%C3%A1%2C%20Mariana!%20Vim%20pelo%20site%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20atendimento." target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+  WhatsApp
+</a>
+
+<script>
+  // Menu no celular
+  const toggle = document.querySelector('.menu-toggle');
+  const menu = document.getElementById('menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', String(open));
+  });
+  menu.addEventListener('click', (e) => {
+    if (e.target.closest('a')) {
+      menu.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  // Botão flutuante aparece depois que os botões do topo saem da tela
+  const floatBtn = document.querySelector('.wa-float');
+  const heroActions = document.querySelector('.hero-actions');
+  const closing = document.querySelector('.closing-actions');
+  let heroVisible = true, closingVisible = false;
+  const update = () => floatBtn.classList.toggle('is-hidden', heroVisible || closingVisible);
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([e]) => { heroVisible = e.isIntersecting; update(); }).observe(heroActions);
+    new IntersectionObserver(([e]) => { closingVisible = e.isIntersecting; update(); }).observe(closing);
+  } else {
+    floatBtn.classList.remove('is-hidden');
+  }
+
+  document.getElementById('ano').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
